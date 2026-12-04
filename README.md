@@ -122,6 +122,46 @@ class MohamedSeddikHafidh:
 
 ```bash
 ┌──(mohamed㉿dev)-[~]
+└─$ ls ./certifications/hedera
+```
+
+## `> certifications`
+
+| Certification | Issuer | Year |
+|---|---|---|
+| Hedera Certified Developer Associate (HCDA) | The Hashgraph Association | 2026 |
+| Hedera Certified Foundation (HCF) | The Hashgraph Association | 2026 |
+| Hedera Business Foundation (HBF) | The Hashgraph Association | 2026 |
+
+---
+
+```bash
+┌──(mohamed㉿dev)-[~]
+└─$ ./trace.sh food-intelligence
+```
+
+## `> how_i_build`
+
+**AI-Powered Food Intelligence**, a fully local GenAI pipeline:
+
+```mermaid
+flowchart LR
+    A[📝 Restaurant review] --> B[⚙️ n8n workflow]
+    B --> C[🧠 Mistral 7B 4-bit on Ollama]
+    C --> D[⭐ Food · Service · Price · Ambiance]
+    D --> E[📱 Flutter and web apps]
+    F[(ChromaDB)] --> G[🔎 FastAPI RAG recommendations]
+    G --> E
+```
+
+| ⚡ Processing time | ✅ Valid structured results | 🪶 Model size |
+|:---:|:---:|:---:|
+| **72 s → 10.8 s** | **51% → 20/20 test reviews** | **about 70% lighter** |
+
+---
+
+```bash
+┌──(mohamed㉿dev)-[~]
 └─$ ./stats.sh --format matrix
 ```
 
