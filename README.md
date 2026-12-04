@@ -17,10 +17,7 @@
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,100:0d1117" alt="" />
 
-```bash
-┌──(mohamed㉿dev)-[~]
-└─$ cat ./about.txt
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1200&pause=500&color=79C0FF&background=161B22&multiline=true&repeat=false&width=800&height=70&lines=%E2%94%8C%E2%94%80%E2%94%80%28mohamed%E3%89%BFdev%29-%5B~%5D;%E2%94%94%E2%94%80%24+cat+.%2Fabout.txt" alt="$ cat ./about.txt" />
 
 <img align="right" width="260" src="https://raw.githubusercontent.com/moseddi/moseddi/output/network.svg" alt="Animated network" />
 
@@ -45,10 +42,7 @@ class MohamedSeddikHafidh:
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,100:0d1117" alt="" />
 
-```bash
-┌──(mohamed㉿dev)-[~]
-└─$ ./enum_stack.sh --show-all
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1200&pause=500&color=79C0FF&background=161B22&multiline=true&repeat=false&width=800&height=70&lines=%E2%94%8C%E2%94%80%E2%94%80%28mohamed%E3%89%BFdev%29-%5B~%5D;%E2%94%94%E2%94%80%24+.%2Fenum_stack.sh+--show-all" alt="$ ./enum_stack.sh --show-all" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=2000&color=38BDF8&vCenter=true&width=192&height=45&lines=%3E+arsenal" alt="> arsenal" />
 
@@ -56,59 +50,25 @@ class MohamedSeddikHafidh:
 
 **[ LANGUAGES ]**
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=38BDF8)
-![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=38BDF8)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=38BDF8)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=38BDF8)
-![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=38BDF8)
-![C++](https://img.shields.io/badge/C%2B%2B-0d1117?style=for-the-badge&logo=cplusplus&logoColor=38BDF8)
-![PHP](https://img.shields.io/badge/PHP-0d1117?style=for-the-badge&logo=php&logoColor=38BDF8)
+<img src="https://skillicons.dev/icons?i=py,java,js,ts,c,cpp,php" alt="Python, Java, JavaScript, TypeScript, C, C++, PHP" />
 
 **[ FRAMEWORKS ]**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=38BDF8)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-0d1117?style=for-the-badge&logo=springboot&logoColor=38BDF8)
-![Django](https://img.shields.io/badge/Django-0d1117?style=for-the-badge&logo=django&logoColor=38BDF8)
-![Symfony](https://img.shields.io/badge/Symfony-0d1117?style=for-the-badge&logo=symfony&logoColor=38BDF8)
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=38BDF8)
-![Angular](https://img.shields.io/badge/Angular-0d1117?style=for-the-badge&logo=angular&logoColor=38BDF8)
-![Flutter](https://img.shields.io/badge/Flutter-0d1117?style=for-the-badge&logo=flutter&logoColor=38BDF8)
+<img src="https://skillicons.dev/icons?i=fastapi,spring,django,symfony,react,angular,flutter" alt="FastAPI, Spring Boot, Django, Symfony, React, Angular, Flutter" />
 
 **[ DATA · INFRA · TOOLS ]**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=38BDF8)
-![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=38BDF8)
-![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=38BDF8)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=38BDF8)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-0d1117?style=for-the-badge&logo=kubernetes&logoColor=38BDF8)
-![Jenkins](https://img.shields.io/badge/Jenkins-0d1117?style=for-the-badge&logo=jenkins&logoColor=38BDF8)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=38BDF8)
-![Prometheus](https://img.shields.io/badge/Prometheus-0d1117?style=for-the-badge&logo=prometheus&logoColor=38BDF8)
-![Grafana](https://img.shields.io/badge/Grafana-0d1117?style=for-the-badge&logo=grafana&logoColor=38BDF8)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=38BDF8)
-![Arduino](https://img.shields.io/badge/Arduino-0d1117?style=for-the-badge&logo=arduino&logoColor=38BDF8)
-![AWS](https://img.shields.io/badge/AWS-0d1117?style=for-the-badge)
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,kubernetes,jenkins,githubactions,prometheus,grafana,aws,git,arduino&perline=6" alt="Databases, DevOps and tools" />
 
 **[ AI · SECURITY ]**
 
-![Ollama](https://img.shields.io/badge/Ollama-0d1117?style=for-the-badge&logo=ollama&logoColor=38BDF8)
-![Mistral 7B](https://img.shields.io/badge/Mistral%207B-0d1117?style=for-the-badge&logo=mistralai&logoColor=38BDF8)
-![RAG](https://img.shields.io/badge/RAG-0d1117?style=for-the-badge)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-0d1117?style=for-the-badge)
-![n8n](https://img.shields.io/badge/n8n-0d1117?style=for-the-badge&logo=n8n&logoColor=38BDF8)
-![XGBoost](https://img.shields.io/badge/XGBoost-0d1117?style=for-the-badge)
-![Keycloak](https://img.shields.io/badge/Keycloak-0d1117?style=for-the-badge&logo=keycloak&logoColor=38BDF8)
-![OAuth2](https://img.shields.io/badge/OAuth2-0d1117?style=for-the-badge)
-![JWT](https://img.shields.io/badge/JWT-0d1117?style=for-the-badge&logo=jsonwebtokens&logoColor=38BDF8)
+`Ollama` `Mistral 7B` `RAG` `ChromaDB` `n8n` `XGBoost` `Keycloak` `OAuth2` `JWT`
 
 </div>
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,100:0d1117" alt="" />
 
-```bash
-┌──(mohamed㉿dev)-[~]
-└─$ cat /var/log/education.log
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1200&pause=500&color=79C0FF&background=161B22&multiline=true&repeat=false&width=800&height=70&lines=%E2%94%8C%E2%94%80%E2%94%80%28mohamed%E3%89%BFdev%29-%5B~%5D;%E2%94%94%E2%94%80%24+cat+%2Fvar%2Flog%2Feducation.log" alt="$ cat /var/log/education.log" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=2000&color=38BDF8&vCenter=true&width=224&height=45&lines=%3E+education" alt="> education" />
 
@@ -119,10 +79,7 @@ class MohamedSeddikHafidh:
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,100:0d1117" alt="" />
 
-```bash
-┌──(mohamed㉿dev)-[~]
-└─$ cat /var/log/experience.log
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1200&pause=500&color=79C0FF&background=161B22&multiline=true&repeat=false&width=800&height=70&lines=%E2%94%8C%E2%94%80%E2%94%80%28mohamed%E3%89%BFdev%29-%5B~%5D;%E2%94%94%E2%94%80%24+cat+%2Fvar%2Flog%2Fexperience.log" alt="$ cat /var/log/experience.log" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=2000&color=38BDF8&vCenter=true&width=240&height=45&lines=%3E+experience" alt="> experience" />
 
@@ -135,10 +92,7 @@ class MohamedSeddikHafidh:
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,100:0d1117" alt="" />
 
-```bash
-┌──(mohamed㉿dev)-[~]
-└─$ ls ./projects --featured
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1200&pause=500&color=79C0FF&background=161B22&multiline=true&repeat=false&width=800&height=70&lines=%E2%94%8C%E2%94%80%E2%94%80%28mohamed%E3%89%BFdev%29-%5B~%5D;%E2%94%94%E2%94%80%24+ls+.%2Fprojects+--featured" alt="$ ls ./projects --featured" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=2000&color=38BDF8&vCenter=true&width=208&height=45&lines=%3E+projects" alt="> projects" />
 
@@ -153,10 +107,7 @@ class MohamedSeddikHafidh:
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,100:0d1117" alt="" />
 
-```bash
-┌──(mohamed㉿dev)-[~]
-└─$ ls ./certifications/hedera
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1200&pause=500&color=79C0FF&background=161B22&multiline=true&repeat=false&width=800&height=70&lines=%E2%94%8C%E2%94%80%E2%94%80%28mohamed%E3%89%BFdev%29-%5B~%5D;%E2%94%94%E2%94%80%24+ls+.%2Fcertifications%2Fhedera" alt="$ ls ./certifications/hedera" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=2000&color=38BDF8&vCenter=true&width=304&height=45&lines=%3E+certifications" alt="> certifications" />
 
@@ -168,10 +119,7 @@ class MohamedSeddikHafidh:
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,100:0d1117" alt="" />
 
-```bash
-┌──(mohamed㉿dev)-[~]
-└─$ ./stats.sh --format matrix
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1200&pause=500&color=79C0FF&background=161B22&multiline=true&repeat=false&width=800&height=70&lines=%E2%94%8C%E2%94%80%E2%94%80%28mohamed%E3%89%BFdev%29-%5B~%5D;%E2%94%94%E2%94%80%24+.%2Fstats.sh+--format+matrix" alt="$ ./stats.sh --format matrix" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2000&pause=2000&color=38BDF8&vCenter=true&width=272&height=45&lines=%3E+github_stats" alt="> github_stats" />
 
@@ -185,10 +133,7 @@ class MohamedSeddikHafidh:
 
 ### `Stay curious. Keep shipping.`
 
-```bash
-┌──(mohamed㉿dev)-[~]
-└─$ exit
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1200&pause=500&color=79C0FF&background=161B22&multiline=true&repeat=false&width=800&height=70&lines=%E2%94%8C%E2%94%80%E2%94%80%28mohamed%E3%89%BFdev%29-%5B~%5D;%E2%94%94%E2%94%80%24+exit" alt="$ exit" />
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:162630,50:172627,100:19261f&height=100&section=footer" alt="Footer wave" />
 
