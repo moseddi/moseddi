@@ -48,7 +48,7 @@ class MohamedSeddikHafidh:
 └─$ ./enum_stack.sh --show-all
 ```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0f766e,100:2563eb&height=80&text=%F0%9F%A7%B0%20Tech%20Stack&fontSize=34&fontColor=ffffff&animation=twinkling" alt="🧰 Tech Stack" />
+## `> arsenal`
 
 <div align="center">
 
@@ -77,12 +77,12 @@ class MohamedSeddikHafidh:
 └─$ cat /var/log/education.log
 ```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:7c3aed,100:db2777&height=80&text=%F0%9F%8E%93%20Education&fontSize=34&fontColor=ffffff&animation=twinkling" alt="🎓 Education" />
+## `> education`
 
 | Degree | Institution | Period | Status |
 |---|---|---|---|
-| Software Engineering (Diplôme d'Ingénieur) | ESPRIT, Tunisia | 2022 – 2027 | ![In progress](https://img.shields.io/badge/In%20progress-7c3aed?style=flat-square) |
-| Baccalauréat, Sciences | Tunisia | 2022 | ![Graduated](https://img.shields.io/badge/Graduated-059669?style=flat-square) |
+| Software Engineering (Diplôme d'Ingénieur) | ESPRIT, Tunisia | 2022 – 2027 | In progress |
+| Baccalauréat, Sciences | Tunisia | 2022 | Graduated |
 
 ---
 
@@ -91,7 +91,7 @@ class MohamedSeddikHafidh:
 └─$ cat /var/log/experience.log
 ```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:c2410c,100:d97706&height=80&text=%F0%9F%92%BC%20Experience&fontSize=34&fontColor=ffffff&animation=twinkling" alt="💼 Experience" />
+## `> experience`
 
 | Role | Company | Period | What I did | Stack | Repo |
 |---|---|---|---|---|---|
@@ -107,7 +107,7 @@ class MohamedSeddikHafidh:
 └─$ ls ./projects --featured
 ```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:1d4ed8,100:0891b2&height=80&text=%F0%9F%9A%80%20Projects&fontSize=34&fontColor=ffffff&animation=twinkling" alt="🚀 Projects" />
+## `> projects`
 
 | Project | Highlights | Stack | Repo |
 |---|---|---|---|
@@ -125,7 +125,7 @@ class MohamedSeddikHafidh:
 └─$ ls ./certifications/hedera
 ```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:047857,100:65a30d&height=80&text=%F0%9F%8F%85%20Certifications&fontSize=34&fontColor=ffffff&animation=twinkling" alt="🏅 Certifications" />
+## `> certifications`
 
 | Certification | Issuer | Year |
 |---|---|---|
@@ -140,7 +140,7 @@ class MohamedSeddikHafidh:
 └─$ ./trace.sh food-intelligence
 ```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:6d28d9,100:2563eb&height=80&text=%E2%9A%99%EF%B8%8F%20How%20I%20Build&fontSize=34&fontColor=ffffff&animation=twinkling" alt="⚙️ How I Build" />
+## `> how_i_build`
 
 **AI-Powered Food Intelligence**, a fully local GenAI pipeline:
 
@@ -152,12 +152,6 @@ flowchart LR
     D --> E[📱 Flutter and web apps]
     F[(ChromaDB)] --> G[🔎 FastAPI RAG recommendations]
     G --> E
-    classDef input fill:#7c3aed,color:#fff,stroke:#a78bfa
-    classDef process fill:#2563eb,color:#fff,stroke:#93c5fd
-    classDef output fill:#059669,color:#fff,stroke:#6ee7b7
-    class A,F input
-    class B,C,G process
-    class D,E output
 ```
 
 | ⚡ Processing time | ✅ Valid structured results | 🪶 Model size |
@@ -171,7 +165,7 @@ flowchart LR
 └─$ ./stats.sh --format matrix
 ```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:be185d,100:7c3aed&height=80&text=%F0%9F%93%8A%20GitHub%20Stats&fontSize=34&fontColor=ffffff&animation=twinkling" alt="📊 GitHub Stats" />
+## `> github_stats`
 
 <div align="center">
 
